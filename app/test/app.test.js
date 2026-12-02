@@ -18,7 +18,7 @@ test('GET /health returns UP', async () => {
 test('GET / serves the home page', async () => {
   const r = await fetch(base + '/');
   assert.strictEqual(r.status, 200);
-  assert.match(await r.text(), /CI\/CD Pipeline Demo WRONG/);
+  assert.match(await r.text(), /CI\/CD Pipeline Demo/);
 });
 test('unknown route returns 404', async () => {
   assert.strictEqual((await fetch(base + '/nope')).status, 404);
